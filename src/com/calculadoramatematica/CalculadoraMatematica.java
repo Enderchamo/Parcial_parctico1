@@ -133,11 +133,12 @@ System.out.println("Ingresa el segundo valor: ");
 double b = a1.nextDouble();   //Leer vaiable b.
     
 
-calculadora.calculadoraMatematica(a, b); //llamar al metodo para usar las varaibles.
+calculadora.calculadoraMatematica(a, b); //llamar al metodo para usar las variables.
 
 
 }
 
 }
+
 
 
